@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/images/banner.png" alt="AI Murder Mystery — голосовой AI-детектив для Minecraft" width="100%">
+<img src="docs/images/banner.jpg" alt="AI Murder Mystery — голосовой AI-детектив для Minecraft" width="100%">
 
 <br>
 
@@ -448,4 +448,4 @@ python tools/package_release.py     # release/detective/ + detective-0.1.0-skele
 
 All-Rights-Reserved.
 
-<div align="center"><sub>Сделано с 🖤 и фиолетовым светом. Никакие ваши слова не покидают ваш компьютер.</sub></div>
+
