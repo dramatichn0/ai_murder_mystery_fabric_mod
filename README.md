@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/images/banner.png" alt="AI Murder Mystery — голосовой AI-детектив для Minecraft" width="100%">
+<img src="docs/images/banner.jpg" alt="AI Murder Mystery — голосовой AI-детектив для Minecraft" width="100%">
 
 <br>
 
