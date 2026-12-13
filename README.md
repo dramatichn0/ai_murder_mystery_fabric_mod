@@ -38,20 +38,20 @@
 
 <table>
   <tr>
-    <td width="50%"><img src="docs/images/shot-01.jpg" alt="Холл особняка"><br><sub><b>Холл особняка.</b> HUD с целью, показаниями и таймером фазы.</sub></td>
-    <td width="50%"><img src="docs/images/shot-02.jpg" alt="Охота"><br><sub><b>Охота.</b> Убийца с ножом в ночном саду.</sub></td>
+    <td width="50%"><img src="docs/images/1.jpg" alt="Холл особняка"><br><sub><b>Холл особняка.</b> HUD с целью, показаниями и таймером фазы.</sub></td>
+    <td width="50%"><img src="docs/images/2.jpg" alt="Охота"><br><sub><b>Охота.</b> Убийца с ножом в ночном саду.</sub></td>
   </tr>
   <tr>
-    <td><img src="docs/images/shot-03.jpg" alt="NPC думает"><br><sub><b>«думает..»</b> — над NPC виден статус, пока LLM формирует ответ.</sub></td>
-    <td><img src="docs/images/shot-04.jpg" alt="NPC говорит"><br><sub><b>«говорит..»</b> — реплика озвучена TTS, субтитры с цветовой полосой эмоции.</sub></td>
+    <td><img src="docs/images/3.jpg" alt="NPC думает"><br><sub><b>«думает..»</b> — над NPC виден статус, пока LLM формирует ответ.</sub></td>
+    <td><img src="docs/images/4.jpg" alt="NPC говорит"><br><sub><b>«говорит..»</b> — реплика озвучена TTS, субтитры с цветовой полосой эмоции.</sub></td>
   </tr>
   <tr>
-    <td><img src="docs/images/shot-05.jpg" alt="Коридор"><br><sub><b>Коридоры особняка</b> с тёплым светом свечей и красными коврами.</sub></td>
-    <td><img src="docs/images/shot-06.jpg" alt="Сад"><br><sub><b>Сад</b> вокруг особняка.</sub></td>
+    <td><img src="docs/images/5.jpg" alt="Коридор"><br><sub><b>Коридоры особняка</b> с тёплым светом свечей и красными коврами.</sub></td>
+    <td><img src="docs/images/6.jpg" alt="Сад"><br><sub><b>Сад</b> вокруг особняка.</sub></td>
   </tr>
   <tr>
-    <td><img src="docs/images/shot-07.jpg" alt="Свет сквозь решётку"><br><sub><b>Игра света и тени</b> — тревожная детективная атмосфера.</sub></td>
-    <td><img src="docs/images/shot-08.jpg" alt="Кухня"><br><sub><b>Кухня</b> — здесь лежит кухонный нож.</sub></td>
+    <td><img src="docs/images/7.jpg" alt="Свет сквозь решётку"><br><sub><b>Игра света и тени</b> — тревожная детективная атмосфера.</sub></td>
+    <td><img src="docs/images/8.jpg" alt="Кухня"><br><sub><b>Кухня</b> — здесь лежит кухонный нож.</sub></td>
   </tr>
 </table>
 
@@ -413,7 +413,7 @@ python tools/package_release.py     # release/detective/ + detective-0.1.0-skele
 
 <table>
   <tr>
-    <td width="200" align="center"><a href="https://t.me/volottttt"><img src="docs/images/music-volottttt.png" width="180" alt="volottttt"></a></td>
+    <td width="200" align="center"><a href="https://t.me/volottttt"><img src="docs/images/volottttt.jpg" width="180" alt="volottttt"></a></td>
     <td>
       <b>Музыку для игры создал <a href="https://t.me/volottttt">volottttt</a>, он же помогал команде.</b><br><br>
       Огромное спасибо!<br><br>
