@@ -448,4 +448,4 @@ python tools/package_release.py     # release/detective/ + detective-0.1.0-skele
 
 All-Rights-Reserved.
 
-<div align="center"><sub>Сделано с 🖤 и фиолетовым светом. Никакие ваши слова не покидают ваш компьютер.</sub></div>
+
