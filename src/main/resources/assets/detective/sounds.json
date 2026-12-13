@@ -1,0 +1,20 @@
+{
+  "music.hunt": {
+    "subtitle": "Охота",
+    "sounds": [
+      { "name": "detective:music/hunting_final", "type": "file", "stream": true, "volume": 0.45 }
+    ]
+  },
+  "music.unpleasing": {
+    "subtitle": "Расследование",
+    "sounds": [
+      { "name": "detective:music/unpleasing_final", "type": "file", "stream": true, "volume": 0.45 }
+    ]
+  },
+  "music.transition": {
+    "subtitle": "Переход к охоте",
+    "sounds": [
+      { "name": "detective:music/thunder_transition", "type": "file", "stream": false, "volume": 1.0 }
+    ]
+  }
+}
